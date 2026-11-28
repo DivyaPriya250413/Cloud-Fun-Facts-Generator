@@ -119,5 +119,6 @@ Add a frontend with Amplify so users can interact visually.
 
 
 **Next Steps:**
+
 I have completed the next steps and uploaded my document. Kindly check my **LinkedIn profile below :**
 https://www.linkedin.com/in/divya-priya2026
