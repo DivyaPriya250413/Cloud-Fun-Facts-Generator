@@ -105,6 +105,7 @@ Open your browser/Postman and test:
   "fact": "The name 'Amazon Web Services' was first used back in 2002."
 }
 
+
 **Outcome of Stage 1**
 At this point, you’ve built a fully functional serverless API:
 
@@ -116,5 +117,7 @@ Store facts in DynamoDB instead of hardcoding them.
 Make them witty using GenAI models.
 Add a frontend with Amplify so users can interact visually.
 
+
+**Next Steps:**
 I have completed the next steps and uploaded my document. Kindly check my **LinkedIn profile below :**
 https://www.linkedin.com/in/divya-priya2026
