@@ -115,3 +115,6 @@ This is your foundation. In the next stages, we’ll:
 Store facts in DynamoDB instead of hardcoding them.
 Make them witty using GenAI models.
 Add a frontend with Amplify so users can interact visually.
+
+I have completed the next steps and uploaded my document. Kindly check my **LinkedIn profile below :**
+https://www.linkedin.com/in/divya-priya2026
